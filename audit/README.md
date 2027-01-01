@@ -8,7 +8,7 @@
 | Reading of the proof | Claude, who contributed ideas to it | Lemma 2 against Keevash's definitions and Theorem 3.1; Sections 3 to 5 by hand; the final text including Corollary 6 | no gap found |
 | Reading of the title, abstract and introduction | Codex | the version of 1 January 2027 before the changes below | five findings, all accepted |
 | Second reading of the abstract and introduction | Codex | the text after those changes | three findings, all accepted |
-| [Use of Keevash's theorem](KEEVASH-INPUT-REVIEW.md) | Codex | whether Theorem 3.1 of Keevash, as stated on p. 18, gives the form assumed in the Lean files | it does, for every finite group and every k ≥ 3; no exception found |
+| [Use of Keevash's theorem](KEEVASH-INPUT-REVIEW.txt) | Codex | whether Theorem 3.1 of Keevash, as stated on p. 18, gives the form assumed in the Lean files | it does, for every finite group and every k ≥ 3; no exception found |
 | [Section 5 and its Lean proof](SECTION-5-LEAN-REVIEW.md) | Codex | the Lean proof of Section 5, written by Claude, against the paper | no change to the paper needed |
 
 The five findings on the opening text, and what was done:

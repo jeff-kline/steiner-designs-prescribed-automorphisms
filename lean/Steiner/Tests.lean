@@ -62,9 +62,9 @@ theorem card_adaptive {ι C : Type*} [Fintype ι] [DecidableEq ι] [Fintype C] [
     _ = Fintype.card C * (a * Fintype.card (ι → C)) := by
         rw [sum_const, card_univ, smul_eq_mul]; ring
 
-namespace Frame
+namespace Ansatz
 
-variable {k L m : ℕ} {F H : Type*} [Group H] {G : Subgroup H} (D : Frame k L m F G)
+variable {k L m : ℕ} {F H : Type*} [Group H] {G : Subgroup H} (D : Ansatz k L m F G)
 
 /-- A block of one design is a block of another if the two samples agree on the outer block that
 joins the clusters of two of its points. -/
@@ -293,7 +293,7 @@ theorem conjTest_of_aut (hk : 3 ≤ k) [Nonempty (Fin m)] (ω : Sample m G)
   ext x
   exact ha j x
 
-end Frame
+end Ansatz
 
 end Steiner
 

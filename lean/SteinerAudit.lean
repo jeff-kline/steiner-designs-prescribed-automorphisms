@@ -10,8 +10,14 @@ import Steiner
 #print axioms Steiner.card_fixed_le
 #print axioms Steiner.card_tests_le
 #print axioms Steiner.exists_independent
-#print axioms Steiner.Frame.design
-#print axioms Steiner.Frame.action_mem_aut
+#print axioms Steiner.Ansatz.design
+#print axioms Steiner.Ansatz.action_mem_aut
 #print axioms Steiner.card_hit_le
 #print axioms Steiner.card_conj_le
 #print axioms Steiner.filling_of_keevash
+#print axioms Steiner.Ansatz.card_badTest_le
+#print axioms Steiner.Ansatz.card_conjTest_le
+#print axioms Steiner.Ansatz.mem_of_few
+#print axioms Steiner.Ansatz.count_le
+#print axioms Steiner.rigidity
+#print axioms Steiner.seed_of_frames

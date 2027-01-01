@@ -28,7 +28,7 @@ def equivariant {H : Type*} [Group H] (G : Subgroup H) : Subgroup (Equiv.Perm H)
     simp
 
 /-- The data fixed before the random choices. -/
-structure Frame (k L m : ℕ) (F : Type*) {H : Type*} [Group H] (G : Subgroup H) where
+structure Ansatz (k L m : ℕ) (F : Type*) {H : Type*} [Group H] (G : Subgroup H) where
   /-- The seed. -/
   seed : Seed k F G
   /-- The pattern. -/
@@ -41,9 +41,9 @@ structure Frame (k L m : ℕ) (F : Type*) {H : Type*} [Group H] (G : Subgroup H)
   enum_inj : ∀ B ∈ outer.blocks, Function.Injective (enum B)
   mem_iff : ∀ B ∈ outer.blocks, ∀ i, i ∈ B ↔ ∃ j, enum B j = i
 
-namespace Frame
+namespace Ansatz
 
-variable {k L m : ℕ} {F H : Type*} [Group H] {G : Subgroup H} (D : Frame k L m F G)
+variable {k L m : ℕ} {F H : Type*} [Group H] {G : Subgroup H} (D : Ansatz k L m F G)
 
 /-- The sample space. Coordinates at pairs that are not incident are not used. -/
 abbrev Sample (m : ℕ) {H : Type*} [Group H] (G : Subgroup H) : Type _ :=
@@ -217,7 +217,7 @@ theorem action_mem_aut [Nonempty (Fin m)] (ω : Sample m G) {g : H} (hg : g ∈ 
     rfl
   rwa [e, Finset.map_refl] at this
 
-end Frame
+end Ansatz
 
 end Steiner
 

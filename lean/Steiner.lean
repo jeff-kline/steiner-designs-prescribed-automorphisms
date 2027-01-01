@@ -17,3 +17,9 @@ public import Steiner.Uniform
 public import Steiner.Support
 public import Steiner.Filling
 public import Steiner.Tests
+public import Steiner.Overgroup
+public import Steiner.Rigidity
+public import Steiner.Union
+public import Steiner.Packing
+public import Steiner.Join
+public import Steiner.ReduceSeed

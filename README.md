@@ -4,7 +4,7 @@ Jeffery Kline
 
 **Status: release candidate for version 1.0.0, not yet admitted.** The repository is private. There is no tag and no DOI. The AI systems that wrote the proof also checked it; no separate reviewer and no independent human expert has examined it. Admission is a release decision, not peer review. [Read the paper (PDF)](paper/main.pdf) · [Review record](audit/README.md) · [Release record](ADMISSION.md)
 
-A Steiner design with block size $k$ is a set of points with a family of $k$-point blocks such that every two points lie together in exactly one block. We prove that for every $k\ge3$ and every finite group $G$ there are infinitely many $v$ for which some Steiner design with $v$ points and block size $k$ has full automorphism group isomorphic to $G$. This proves Conjecture 2.8 of Babai (1981), which asks for one such design for each $k$ and $G$, in the stronger form stated by Kantor. The stronger form was known for $k=3$, by work of Mendelsohn and of Doyen and Kantor, and when $k$ or $k-1$ is a prime power, where it was announced by Babai and proved by Kantor.
+A Steiner design with block size $k$ is a set of points with a family of $k$-point blocks such that every two points lie together in exactly one block. We prove that for every $k\ge3$ and every finite group $G$ there are infinitely many $v$ for which some Steiner design with $v$ points and block size $k$ has full automorphism group isomorphic to $G$. This proves Conjecture 2.8 of Babai (1981), which asks for one such design for each $k$ and $G$, in the stronger form stated by Kantor. It was known only for $k=3$ and when $k$ or $k-1$ is a prime power.
 
 At each order $v$ that we construct there are at least $\exp(cv^2)$ nonisomorphic designs with this property, where $c>0$ depends only on $k$ and $G$. The proof uses a decomposition theorem of Keevash to build designs on which $G$ acts, and then changes local coordinates at random to rule out every other automorphism. It gives no explicit orders.
 
@@ -24,7 +24,7 @@ Not new: the case $k=3$, due to [Mendelsohn](https://doi.org/10.1016/0097-3165(7
 
 ## Formal verification
 
-Lean 4 proofs are being written and are not part of this candidate.
+Lean 4 proofs are being written on the branch `lean` and are not part of this candidate. Theorem 1 is not proved in Lean.
 
 ## Paper
 

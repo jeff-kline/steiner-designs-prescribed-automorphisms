@@ -16,7 +16,7 @@ L. Babai, "On the abstract group of automorphisms" (1981), p. 8: "CONJECTURE 2.8
 |---|---|---|
 | $k=3$, some $v$ | Mendelsohn 1978 | reported by Babai 1981 and by Doyen and Kantor |
 | $k=3$, every sufficiently large admissible $v$ | Doyen and Kantor 2022, arXiv 1808.03615, Theorem 1.1 | statement |
-| $k$ or $k-1$ a prime power, infinitely many $v$ | announced in Babai 1981, p. 8; Kantor 2019, arXiv 1805.12091, Theorem 1.1 | statement and start of proof |
+| $k$ or $k-1$ a prime power, infinitely many $v$ | announced in Babai 1981, p. 8, without a number of orders; Kantor 2019, arXiv 1805.12091, Theorem 1.1 | statement and start of proof |
 | Only a subgroup isomorphic to $G$: every $k$ if the order of $G$ is odd, partial results if it is even | Kantor 2022, arXiv 1909.10126, Theorems 1.1 to 1.3 | statements, odd case, Section 8 |
 | Full group in those cases, assuming a conjecture about affine spaces | Kantor 2022, Theorem 8.2 | statement |
 

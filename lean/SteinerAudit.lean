@@ -6,3 +6,4 @@ import Steiner
 #print axioms Steiner.babai_of_halves
 #print axioms Steiner.inLattice_of_dvd
 #print axioms Steiner.completion_of_keevash
+#print axioms Steiner.outer_of_keevash

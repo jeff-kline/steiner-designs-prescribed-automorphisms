@@ -11,7 +11,7 @@ Work in progress. **Theorem 1 is not proved in Lean.** The proof is split into a
 | `centralizer_equivariant` | equation (1), the nontrivial inclusion | proved with no assumption |
 | `SeedStatement` | Lemma 4, existence | open |
 | `FillingStatement` | Lemma 5, existence | open |
-| `OuterStatement` | the observation after Lemma 2 | open |
+| `outer_of_keevash` | the observation after Lemma 2 | `OuterStatement` proved, assuming `KeevashInput` for every block size |
 | `RigidityStatement` | Section 5 | open |
 
 `KeevashInput` is the consequence of Theorem 3.1 in Keevash's "The existence of designs II" that the paper uses. The paper checks the hypotheses of that theorem. Lean takes the consequence as an assumption. Corollary 6 and the explicit progression of orders in Theorem 1 are not stated in Lean.

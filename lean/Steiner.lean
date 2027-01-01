@@ -5,3 +5,5 @@ public import Steiner.Definitions
 public import Steiner.Toolkit
 public import Steiner.Assembly
 public import Steiner.Completion
+public import Steiner.Outer
+public import Steiner.Develop

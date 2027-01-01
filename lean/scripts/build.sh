@@ -2,8 +2,8 @@
 # Run from lean/. Build one Lake target through a bounded logger. Keeps Lake's exit status and fails on any
 # warning other than "declaration uses 'sorry'" (and on sorry warnings unless lean/ALLOW_SORRY exists).
 set -uo pipefail
-target="${1:-SamplingBP}"
-[[ $target =~ ^SamplingBP(\.[[:alnum:]_]+)*$ ]] || { echo "bad target"; exit 2; }
+target="${1:-Steiner}"
+[[ $target =~ ^Steiner(\.[[:alnum:]_]+)*$ ]] || { echo "bad target"; exit 2; }
 mkdir -p ../build/lean-logs
 logfile="../build/lean-logs/$target.log"; countfile="../build/lean-logs/$target.counts"
 : > "$logfile"

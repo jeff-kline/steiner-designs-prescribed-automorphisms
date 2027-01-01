@@ -9,8 +9,11 @@ Work in progress. **Theorem 1 is not proved in Lean.** The proof is split into a
 | `inLattice_of_dvd` | Lemma 2, integral lattice | proved with no assumption |
 | `path_translation` | Lemma 5, last step | proved with no assumption |
 | `centralizer_equivariant` | equation (1), the nontrivial inclusion | proved with no assumption |
+| `card_fixed_le` | fixed-point bound, Section 5 | proved with no assumption |
+| `Frame.design`, `Frame.action_mem_aut` | Section 5: every choice of coordinates gives a Steiner design on which `G` acts | proved with no assumption |
+| `card_tests_le`, `exists_independent`, `card_hit_le`, `card_conj_le` | tools for the two probability bounds | proved with no assumption |
 | `SeedStatement` | Lemma 4, existence | open |
-| `FillingStatement` | Lemma 5, existence | open |
+| `filling_of_keevash` | Lemma 5 | `FillingStatement` proved, assuming `KeevashInput` |
 | `outer_of_keevash` | the observation after Lemma 2 | `OuterStatement` proved, assuming `KeevashInput` for every block size |
 | `RigidityStatement` | Section 5 | open |
 

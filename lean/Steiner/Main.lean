@@ -23,12 +23,12 @@ theorem babai_of_keevash (input : ∀ j, 3 ≤ j → KeevashInput j) {k : ℕ} (
     BabaiStatement k :=
   babai_of_rigidity_keevash hk (rigidity hk) input
 
-/-- Babai's own form: one design for each group. -/
+/-- Babai's own form: one design for each group. The bound `k < v` excludes the degenerate designs
+with at most one block. -/
 theorem babai_one (input : ∀ j, 3 ≤ j → KeevashInput j) {k : ℕ} (hk : 3 ≤ k)
     (G : Type) [Group G] [Finite G] :
-    ∃ (v : ℕ) (D : Design (Fin v) k), Nonempty (D.aut ≃* G) :=
-  let ⟨v, _, D, h⟩ := babai_of_keevash input hk G 0
-  ⟨v, D, h⟩
+    ∃ v : ℕ, k < v ∧ ∃ D : Design (Fin v) k, Nonempty (D.aut ≃* G) :=
+  babai_of_keevash input hk G (k + 1)
 
 end Steiner
 

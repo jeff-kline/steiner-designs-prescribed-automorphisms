@@ -2,7 +2,7 @@
 
 Jeffery Kline
 
-**Status: release candidate for version 1.0.0, not yet admitted.** The repository is private. There is no tag and no DOI. Lean 4 checks the proof from one consequence of a published theorem of Keevash. A separate AI session reviewed what Lean does not check and found no gap. No independent human expert has examined the proof. Admission is a release decision, not peer review. [Read the paper (PDF)](paper/main.pdf) · [Review record](audit/README.md) · [Release record](ADMISSION.md)
+**Status: release candidate for version 1.0.0, not yet admitted.** There is no tag and no DOI yet. Lean 4 checks the proof from one consequence of a published theorem of Keevash. A separate AI session reviewed what Lean does not check and found no gap. No independent human expert has examined the proof. Admission is a release decision, not peer review. [Read the paper (PDF)](paper/main.pdf) · [Review record](audit/README.md) · [Release record](ADMISSION.md)
 
 A Steiner design with block size $k$ is a set of points with a family of $k$-point blocks such that every two points lie together in exactly one block. We prove that for every $k\ge3$ and every finite group $G$ there are infinitely many $v$ for which some Steiner design with $v$ points and block size $k$ has full automorphism group isomorphic to $G$. This proves Conjecture 2.8 of Babai (1981), which asks for one such design for each $k$ and $G$, in the stronger form stated by Kantor. It was previously known for $k=3$ and when $k$ or $k-1$ is a prime power.
 

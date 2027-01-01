@@ -1,4 +1,4 @@
-.PHONY: paper verify
+.PHONY: paper verify lean
 PDFLATEX ?= pdflatex
 SHA256 ?= $(if $(shell command -v sha256sum),sha256sum,shasum -a 256)
 export TEXINPUTS = paper/:
@@ -14,3 +14,9 @@ paper:
 
 verify: MANIFEST.sha256
 	$(SHA256) -c MANIFEST.sha256
+
+lean:
+	@mkdir -p build
+	cd lean && lake exe cache get && bash scripts/build.sh Steiner
+	cd lean && lake env lean SteinerAudit.lean | grep . > ../build/lean-axioms.txt
+	cmp build/lean-axioms.txt evidence/lean-axioms.txt && echo "MATCH: Lean axiom report equals evidence/lean-axioms.txt"

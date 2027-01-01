@@ -27,18 +27,20 @@ L. Babai, "On the abstract group of automorphisms" (1981), p. 8: "CONJECTURE 2.8
 
 ## Searches
 
-| Source | 1 January 2027, first search | 1 January 2027, second search |
-|---|---|---|
-| Web | 16 queries | 2 queries |
-| arXiv listings | 12 queries on titles and abstracts | 8 queries |
-| Hexagon | 18 catalogue queries | every title listed for December 2026 (13368) and for January 2027 so far (244), filtered by keyword |
-| GitHub | repositories, code, three conjecture collections | 5 repository and 5 code queries; four files opened |
-| Zenodo | several queries, some refused for rate | 3 queries answered; one on Babai and Steiner refused for rate in the second search |
-| aiXiv | not searched | 3 queries |
-| Citations | OpenAlex: papers citing Kantor 2019 and 2022, Doyen and Kantor, and Babai 1981 | not repeated |
-| zbMATH | title searches from 2020 | not repeated |
+| Source | 1 January 2027, first search | 1 January 2027, second search | 1 January 2027, third search, before the repository is made public |
+|---|---|---|---|
+| Web | 16 queries | 2 queries | 2 queries |
+| arXiv listings | 12 queries on titles and abstracts | 8 queries | 8 queries |
+| Hexagon | 18 catalogue queries | every title listed for December 2026 (13368) and for January 2027 so far (244), filtered by keyword | 665 titles listed for January 2027, filtered by keyword |
+| GitHub | repositories, code, three conjecture collections | 5 repository and 5 code queries; four files opened | 4 repository and 2 code queries |
+| Zenodo | several queries, some refused for rate | 3 queries answered; one on Babai and Steiner refused for rate in the second search | 3 queries answered, including Babai and Steiner |
+| aiXiv | not searched | 3 queries | not repeated |
+| Citations | OpenAlex: papers citing Kantor 2019 and 2022, Doyen and Kantor, and Babai 1981 | not repeated | not repeated |
+| zbMATH | title searches from 2020 | not repeated | not repeated |
 
-In the second search a first batch on arXiv and GitHub returned nothing because the queries were malformed. Only the corrected batch is counted.
+In the second search a first batch on arXiv and GitHub returned nothing because the queries were malformed. Only the corrected batch is counted. In the third search three Zenodo queries sorted by date gave unrelated records and were replaced by the three counted.
+
+The third search also met arXiv 2611.26226 (Wang, Li and Shi, November 2026), which applies Keevash's theorem to generalized Steiner systems. Its abstract does not mention automorphisms.
 
 **Not performed.** MathSciNet, Google Scholar, AIRR, and citation data from Semantic Scholar. Hexagon abstracts were not read in the second search, only titles. Neither Babai nor Kantor has been asked.
 

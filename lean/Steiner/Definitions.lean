@@ -11,7 +11,7 @@ halves that meet only at `Seed` and `Filling`:
 
 * `RigidityStatement` (Section 5 of the paper) assumes no published theorem;
 * `SeedStatement` and `FillingStatement` (Sections 3 and 4) take `CompletionStatement` (Lemma 2),
-  which in turn is to follow from `KeevashInput`, the one result quoted from the literature.
+  which in turn follows from `KeevashInput`, the one result quoted from the literature.
 -/
 
 @[expose] public section

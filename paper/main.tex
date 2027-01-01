@@ -34,7 +34,7 @@
 \begin{abstract}
 A Steiner design with block size $k$ is a set of points with a family of $k$-point blocks such that every two points lie together in exactly one block. We prove that for every $k\ge3$ and every finite group $G$ there are infinitely many $v$ for which some Steiner design with $v$ points and block size $k$ has full automorphism group isomorphic to $G$. This proves Conjecture 2.8 of Babai (1981), which asks for one such design for each $k$ and $G$, in the stronger form stated by Kantor. It was previously known for $k=3$ and when $k$ or $k-1$ is a prime power.
 
-At each order $v$ that we construct there are at least $\exp(cv^2)$ nonisomorphic designs with this property, where $c>0$ depends only on $k$ and $G$. The proof uses a decomposition theorem of Keevash to build designs on which $G$ acts, and then changes local coordinates at random to rule out every other automorphism. It gives no explicit orders.
+At each order $v$ that we construct there are at least $\exp(cv^2)$ nonisomorphic designs with this property, where $c>0$ depends only on $k$ and $G$. The proof uses a decomposition theorem of Keevash to build designs on which $G$ acts, and then changes local coordinates at random to rule out every other automorphism. It gives no explicit orders. The derivation of both results from the form of Keevash's theorem that we use is formalized in Lean 4.
 \end{abstract}
 
 \section{Introduction}\label{sec:intro}
@@ -75,8 +75,11 @@ So each such $\sigma$ is an automorphism with probability at most $\exp(-\eta v^
 
 \input{core}
 
+\section*{Formal verification}
+Theorem~\ref{main}, Lemmas~\ref{dense} and~\ref{seed} and Corollary~\ref{count} are formalized in Lean 4, with the library Mathlib, from one hypothesis. It says that for every block size $j\ge3$, every finite group $P$ and every $\Delta$, the following holds on sufficiently many indices: if each index has at most $\Delta$ partners at which a tag is missing, and the set of remaining tags is an integer combination of labelled $j$-cliques, then that set is a disjoint union of labelled $j$-cliques. The proof of Lemma~\ref{dense} derives this from Theorem~3.1 of~\cite{Kee}. Lean proves neither that theorem nor the derivation. Lemma~\ref{path} is formalized for one $L\ge k$, which is all that Theorem~\ref{main} needs. Lemma~\ref{helpers} is not formalized, because the Lean proofs place the prescribed cliques explicitly. Given the seed, the filling and an outer design, the argument of Section~\ref{sec:rigid} is formalized without using Keevash's theorem. The README of the release repository describes the formal statements.
+
 \section*{Role of AI}
-AI assisted the derivations, the literature search and the exposition under the author's direction. The AI systems that wrote the proofs also checked them. No separate reviewer and no independent human expert has examined the proofs.
+AI assisted the derivations, the formalization, the literature search and the exposition under the author's direction. The Lean kernel checks the formal proofs; process-separated AI reviews compared the formal statements with this paper. Process-separated AI reviews checked the proofs; they are not independent expert peer review, and no independent human expert has examined the proofs. The release repository records the sources, the reviews and their dispositions.
 
 \begin{thebibliography}{9}
 \bibitem{babai} L. Babai. On the abstract group of automorphisms. In \textit{Combinatorics (Swansea, 1981)}, London Mathematical Society Lecture Note Series 52, Cambridge University Press, 1981, 1–40. \href{https://doi.org/10.1017/CBO9780511662157.003}{doi:10.1017/CBO9780511662157.003}.

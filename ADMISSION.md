@@ -6,9 +6,9 @@ The repository is private and controlled by the author.
 
 | Gate | State on 1 January 2027 | Open |
 |---|---|---|
-| P1, prior work | searched twice on 1 January 2027; no earlier proof found ([log](audit/P1-SEARCH-LOG.md)) | repeat within 7 days before a tag |
-| A1, claims | opening text read against the proof, five findings applied ([record](audit/README.md)) | review of the proof by a reader who did not write it; the author's approval of the title, abstract and introduction |
-| R1, release | paper builds from source; manifest recorded | tag, archive, DOI |
+| P1, prior work | searched three times on 1 January 2027; no earlier proof found ([log](audit/P1-SEARCH-LOG.md)) | repeat within 7 days before a tag |
+| A1, claims | Theorem 1 and Corollary 6 formalized in Lean 4 from one consequence of Keevash's theorem; cold AI review of what Lean does not check, no gap found ([record](audit/README.md)) | the author's approval of the title, abstract and introduction; no human expert has examined the proof |
+| R1, release | paper builds from source; Lean files build in CI; manifest recorded | tag, archive, DOI |
 
 **Obstacle.** Kantor (2022) names it: no method was known for recovering a geometry from the design when neither $k$ nor $k-1$ is a prime power. The proof does not recover one.
 

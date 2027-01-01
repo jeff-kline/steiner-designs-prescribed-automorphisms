@@ -10,7 +10,7 @@
 | Reading of the title, abstract and introduction | Codex | the version of 1 January 2027 before the changes below | five findings, all accepted |
 | Second reading of the abstract and introduction | Codex | the text after those changes | three findings, all accepted |
 | [Use of Keevash's theorem](KEEVASH-INPUT-REVIEW.txt) | Codex | whether Theorem 3.1 of Keevash, as stated on p. 18, gives the form assumed in the Lean files | it does, for every finite group and every k ≥ 3; no exception found |
-| [Lean statements against the paper](LEAN-STATEMENT-CHECK.md) | a fresh session of Claude (Sonnet), started by the session that assembled this release | the formal statements, and the sentences about Lean | the statements match; six corrections to wording and records, all made |
+| [Lean statements against the paper](lean-prose-check.md) | a fresh session of Claude (Sonnet), started by the session that assembled this release | the formal statements, and the sentences about Lean | the statements match; six corrections to wording and records, all made |
 | [Note on the full Lean statement](FULL-STATEMENT-LEAN-NOTE.md) | Codex, who wrote those Lean files | how `full_of_keevash` proves the progression, the action and Corollary 6, and where the count differs from the paper | the paper's proof of Corollary 6 is kept |
 | [Section 5 and its Lean proof](SECTION-5-LEAN-REVIEW.md) | Codex | the Lean proof of Section 5, written by Claude, against the paper | no change to the paper needed |
 

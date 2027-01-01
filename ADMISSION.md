@@ -17,7 +17,7 @@ On 1 January 2027 the author approved the title, abstract and introduction and d
 - Zenodo record 25871806: version DOI [10.5281/zenodo.25871806](https://doi.org/10.5281/zenodo.25871806), all versions [10.5281/zenodo.25871805](https://doi.org/10.5281/zenodo.25871805). Title, creator, version, date and license match. DataCite registered the version DOI at 16:44 UTC.
 - The Zenodo file `jeff-kline/steiner-designs-prescribed-automorphisms-v1.0.0.zip` (465756 bytes, MD5 31a72e963f15030792e6d65dcb81a962, SHA-256 d6f87ff1de7e5497f63fec6b077754c56de82a396fef202565216c72c6127bad) is byte-identical to the GitHub `zipball/v1.0.0`, downloaded after the release.
 - `make verify` and `make paper` pass on the extracted Zenodo archive, and the PDF is byte-identical to the tagged one. The Lean files were not rebuilt from the archive.
-- Site entry: not yet made.
+- Site entry: published on 1 January 2027 at [jeff-kline.github.io](https://jeff-kline.github.io/) (commit 6b90508).
 
 **Obstacle.** Kantor (2022) names it: no method was known for recovering a geometry from the design when neither $k$ nor $k-1$ is a prime power. The proof does not recover one.
 

@@ -1,0 +1,91 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,margin=1.08in,headheight=16pt]{geometry}
+\IfFileExists{glyphtounicode.tex}{\input{glyphtounicode}\pdfgentounicode=1}{}
+\usepackage{amsmath,amsthm,amssymb,microtype,xcolor,fancyhdr}
+\definecolor{pine}{RGB}{10,89,84}
+\usepackage[colorlinks,allcolors=pine,pdftitle={A proof of Babai's conjecture on automorphism groups of Steiner designs},pdfauthor={Jeffery Kline}]{hyperref}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\color{pine}Automorphism groups of Steiner designs}
+\fancyhead[R]{\small Release candidate}
+\fancyfoot[C]{\thepage}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\Aut}{\operatorname{Aut}}
+\newcommand{\Sym}{\operatorname{Sym}}
+\newcommand{\calT}{\mathcal T}
+\newcommand{\la}{\lambda}
+\newcommand{\e}{\mathbf e}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\inv}{^{-1}}
+\newcommand{\pt}[1]{\par\smallskip\noindent\textbf{#1.}\enspace}
+\setlength{\emergencystretch}{2em}
+\renewcommand{\labelitemi}{$\bullet$}
+\begin{document}
+\thispagestyle{plain}
+\begin{center}
+{\LARGE\bfseries A proof of Babai's conjecture\\on automorphism groups of Steiner designs\par}
+\vspace{10pt}
+{\large Jeffery Kline\par}
+\vspace{4pt}
+{\small January 1, 2027\\[3pt]Version 1.0.0, release candidate\par}
+\end{center}
+\vspace{6pt}
+\begin{abstract}
+A Steiner design with block size $k$ is a set of points with a family of $k$-point blocks such that every two points lie together in exactly one block. We prove that for every $k\ge3$ and every finite group $G$ there are infinitely many $v$ for which some Steiner design with $v$ points and block size $k$ has full automorphism group isomorphic to $G$. This proves Conjecture 2.8 of Babai (1981), which asks for one such design for each $k$ and $G$, in the stronger form stated by Kantor. It was previously known for $k=3$ and when $k$ or $k-1$ is a prime power.
+
+At each order $v$ that we construct there are at least $\exp(cv^2)$ nonisomorphic designs with this property, where $c>0$ depends only on $k$ and $G$. The proof uses a decomposition theorem of Keevash to build designs on which $G$ acts, and then changes local coordinates at random to rule out every other automorphism. It gives no explicit orders.
+\end{abstract}
+
+\section{Introduction}\label{sec:intro}
+
+A Steiner $2$-$(v,k,1)$ design is a set of $v$ points with a family of $k$-element subsets, called blocks, such that every pair of distinct points lies in exactly one block. An automorphism is a permutation of the points that carries blocks to blocks. We ask which finite groups are isomorphic to the \emph{full} automorphism group of a design with a given block size.
+
+The word \emph{full} carries the difficulty. It is one task to build a design on which $G$ acts, and another to be sure that nothing else does. Frucht~\cite{frucht} proved in 1939 that every finite group is the full automorphism group of a graph, and many kinds of combinatorial object have since been shown to have the same property. Babai surveyed the subject in 1981. His Conjecture~2.8 \cite[p.~8]{babai} says that for every fixed $k\ge3$ every finite group is the full automorphism group of some Steiner $2$-$(v,k,1)$ design. Kantor~\cite[Section~1]{K2} states it in a stronger form, with infinitely many orders $v$ for each group. We prove the stronger form.
+
+Several cases were known. For triples, Mendelsohn~\cite{mendelsohn} showed in 1978 that every finite group occurs, and Doyen and Kantor~\cite{DK} that it occurs at every sufficiently large order $v\equiv1,3\pmod6$. When $k$ or $k-1$ is a prime power, Babai~\cite[p.~8]{babai} announced that every finite group occurs, without publishing a proof. Kantor~\cite{K1} proved it, with infinitely many $v$ for each group. Kantor starts from the lines of a projective or affine space over a finite field, changes them in a few subspaces, and recovers the space from the resulting design. For other block sizes, he wrote that the conjecture ``presently seems out of reach''~\cite[Section~1]{K2}, because no method was apparent for recovering a geometry from the design. The smallest $k$ for which neither $k$ nor $k-1$ is a prime power is $15$. We prove the conjecture for every $k\ge3$.
+
+\begin{theorem}\label{main}
+For every integer \(k\ge3\) and every finite group \(G\), there are
+infinitely many orders \(v\) for which a Steiner \(2\)-\((v,k,1)\)
+design has full automorphism group isomorphic to \(G\).
+More precisely, there exist fixed integers \(f,h,L\ge k\) for which
+this holds at \(v=f+mh\) for every sufficiently large
+\(m\equiv1\pmod{L(L-1)}\). The action can be chosen to fix a subdesign
+of order \(f\) pointwise and to act freely on its complement.
+\end{theorem}
+
+The designs are also numerous: at each of these orders there are at least $\exp(cv^2)$ of them up to isomorphism, for some $c>0$ that depends only on $k$ and $G$ (Corollary~\ref{count}). The theorem does not say how large $m$ must be, and it does not reach every admissible order. For triples the theorem of Doyen and Kantor is stronger in that respect.
+
+\subsection*{How the proof goes}
+
+Existence and rigidity are handled separately.
+
+\emph{Existence.} Take many fibres indexed by $i$, each a copy of a finite group $P$. We want to cover every pair of points in different fibres exactly once, except for the pairs in certain omitted matchings. Each omitted matching joins $(i,x)$ to $(j,xd)$ for all $x\in P$, with $i,j,d$ fixed, and each fibre has boundedly many partners with which a matching is omitted. Section~\ref{sec:tags} does this by blocks on which $P$ acts, provided that $P$ is perfect, that there are enough fibres, and that two divisibility conditions hold. For a general group the labels $d$ give a further obstruction, a homomorphism from $P$ to an abelian group. For a perfect group every such homomorphism is trivial. The completion is an application of Keevash's theorem on decompositions~\cite{Kee}, the one deep result we use. The labelled blocks of Section~\ref{sec:tags} are, up to inverting the labels, the signed blocks of Kline~\cite{Kline}, where this kind of obstruction is described for every finite group. We embed $G$ in an alternating group to have a perfect group to work with. Section~\ref{sec:seed} then builds a \emph{seed}: a design on a fixed set $F$ together with a finite perfect group $H$ containing $G$, on which $G$ acts by fixing $F$ and multiplying in $H$.
+
+\emph{Assembly.} Take many copies of the seed that share the set $F$. Each copy contributes a \emph{cluster} of $|H|$ points, and only the pairs of points in different clusters remain to be covered. An ordinary Steiner design whose points are the clusters, and whose blocks have some larger size $L$, says which sets of $L$ clusters to fill together. For each such set we use one pattern, built in Lemma~\ref{path}. The only symmetries of the pattern that preserve every cluster are the simultaneous left multiplications by elements of $H$. In each copy of the pattern we change the coordinates of every cluster independently and at random, by permutations that commute with $G$. So $G$ still acts.
+
+\emph{Rigidity.} Fix a permutation $\sigma$ of the points that does not come from $G$. There are three cases.
+\begin{itemize}
+\item If $\sigma$ fails to preserve many of the clusters, then for it to be an automorphism a number of events proportional to $v^2$ must all occur. After some of the random choices are revealed these events are independent, and the probability of each is at most a constant less than one.
+\item If $\sigma$ preserves most clusters but on many of them does not act as an element of $G$, the same holds with a different family of events.
+\item In the remaining case $\sigma$ cannot be an automorphism. If it were, it would agree with one element of $G$ on more points than two distinct automorphisms can share.
+\end{itemize}
+So each such $\sigma$ is an automorphism with probability at most $\exp(-\eta v^2)$ for a fixed $\eta>0$. There are at most $v!$ permutations, far fewer than $\exp(\eta v^2)$, so some choice of coordinates leaves no automorphisms except those in $G$. The argument does not assume that the clusters can be recognized from the design.
+
+\input{core}
+
+\section*{Role of AI}
+AI assisted the derivations, the literature search and the exposition under the author's direction. The AI systems that wrote the proofs also checked them. No separate reviewer and no independent human expert has examined the proofs.
+
+\begin{thebibliography}{9}
+\bibitem{babai} L. Babai. On the abstract group of automorphisms. In \textit{Combinatorics (Swansea, 1981)}, London Mathematical Society Lecture Note Series 52, Cambridge University Press, 1981, 1–40. \href{https://doi.org/10.1017/CBO9780511662157.003}{doi:10.1017/CBO9780511662157.003}.
+\bibitem{DK} J. Doyen and W. M. Kantor. Automorphism groups of Steiner triple systems. \textit{Algebraic Combinatorics} \textbf{5} (2022), 593–608. \href{https://doi.org/10.5802/alco.240}{doi:10.5802/alco.240}.
+\bibitem{frucht} R. Frucht. Herstellung von Graphen mit vorgegebener abstrakter Gruppe. \textit{Compositio Mathematica} \textbf{6} (1939), 239–250.
+\bibitem{K1} W. M. Kantor. Automorphism groups of designs with $\lambda=1$. \textit{Discrete Mathematics} \textbf{342} (2019), 2886–2892. \href{https://doi.org/10.1016/j.disc.2019.01.030}{doi:10.1016/j.disc.2019.01.030}.
+\bibitem{K2} W. M. Kantor. Automorphism subgroups for designs with $\lambda=1$. \textit{Designs, Codes and Cryptography} \textbf{90} (2022), 2145–2157. \href{https://doi.org/10.1007/s10623-021-00936-x}{doi:10.1007/s10623-021-00936-x}; \href{https://arxiv.org/abs/1909.10126v2}{arXiv:1909.10126v2}.
+\bibitem{Kee} P. Keevash. The existence of designs II. \href{https://arxiv.org/abs/1802.05900v1}{arXiv:1802.05900v1} (2018).
+\bibitem{Kline} J. Kline. The generalized Hall–Paige conjecture and Bhaskar Rao designs over large finite groups. Version 1.1.0 (2026). \href{https://doi.org/10.5281/zenodo.25770756}{doi:10.5281/zenodo.25770756}.
+\bibitem{mendelsohn} E. Mendelsohn. On the groups of automorphisms of Steiner triple and quadruple systems. \textit{Journal of Combinatorial Theory, Series A} \textbf{25} (1978), 97–104. \href{https://doi.org/10.1016/0097-3165(78)90072-9}{doi:10.1016/0097-3165(78)90072-9}.
+\end{thebibliography}
+\end{document}

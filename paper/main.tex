@@ -49,13 +49,13 @@ Several cases were known. For triples, Mendelsohn~\cite{mendelsohn} showed in 19
 For every integer \(k\ge3\) and every finite group \(G\), there are
 infinitely many orders \(v\) for which a Steiner \(2\)-\((v,k,1)\)
 design has full automorphism group isomorphic to \(G\).
-More precisely, there exist fixed integers \(f,h,L\ge k\) for which
-this holds at \(v=f+mh\) for every sufficiently large
+More precisely, there exist fixed integers \(f,h,L\), each at least
+\(k\), for which this holds at \(v=f+mh\) for every sufficiently large
 \(m\equiv1\pmod{L(L-1)}\). The action can be chosen to fix a subdesign
 of order \(f\) pointwise and to act freely on its complement.
 \end{theorem}
 
-The designs are also numerous: at each of these orders there are at least $\exp(cv^2)$ of them up to isomorphism, for some $c>0$ that depends only on $k$ and $G$ (Corollary~\ref{count}). The theorem does not say how large $m$ must be, and it does not reach every admissible order. For triples the theorem of Doyen and Kantor is stronger in that respect.
+The designs are also numerous: at each of these orders, once $m$ is large enough, there are at least $\exp(cv^2)$ of them up to isomorphism, for some $c>0$ that depends only on $k$ and $G$ (Corollary~\ref{count}). The theorem does not say how large $m$ must be, and it does not reach every admissible order. For triples the theorem of Doyen and Kantor is stronger in that respect.
 
 \subsection*{How the proof goes}
 
@@ -67,7 +67,7 @@ Existence and rigidity are handled separately.
 
 \emph{Rigidity.} Fix a permutation $\sigma$ of the points that does not come from $G$. There are three cases.
 \begin{itemize}
-\item If $\sigma$ fails to preserve many of the clusters, then for it to be an automorphism a number of events proportional to $v^2$ must all occur. After some of the random choices are revealed these events are independent, and the probability of each is at most a constant less than one.
+\item If there are many clusters that $\sigma$ does not preserve, then for it to be an automorphism a number of events proportional to $v^2$ must all occur. After some of the random choices are revealed these events are independent, and the probability of each is at most a constant less than one.
 \item If $\sigma$ preserves most clusters but on many of them does not act as an element of $G$, the same holds with a different family of events.
 \item In the remaining case $\sigma$ cannot be an automorphism. If it were, it would agree with one element of $G$ on more points than two distinct automorphisms can share.
 \end{itemize}

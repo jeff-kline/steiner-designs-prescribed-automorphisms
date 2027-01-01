@@ -23,3 +23,10 @@ public import Steiner.Union
 public import Steiner.Packing
 public import Steiner.Join
 public import Steiner.ReduceSeed
+public import Steiner.Layer
+public import Steiner.Star
+public import Steiner.Scheme
+public import Steiner.Lines
+public import Steiner.Grid
+public import Steiner.Seed
+public import Steiner.Main

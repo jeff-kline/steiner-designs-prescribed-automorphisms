@@ -21,3 +21,7 @@ import Steiner
 #print axioms Steiner.Ansatz.count_le
 #print axioms Steiner.rigidity
 #print axioms Steiner.seed_of_frames
+#print axioms Steiner.frames
+#print axioms Steiner.seed_of_keevash
+#print axioms Steiner.babai_of_keevash
+#print axioms Steiner.babai_one

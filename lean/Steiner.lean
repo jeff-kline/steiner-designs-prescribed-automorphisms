@@ -30,3 +30,4 @@ public import Steiner.Lines
 public import Steiner.Grid
 public import Steiner.Seed
 public import Steiner.Main
+public import Steiner.Full

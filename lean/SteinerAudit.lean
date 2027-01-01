@@ -25,3 +25,5 @@ import Steiner
 #print axioms Steiner.seed_of_keevash
 #print axioms Steiner.babai_of_keevash
 #print axioms Steiner.babai_one
+#print axioms Steiner.FullStatement.babai
+#print axioms Steiner.full_of_keevash

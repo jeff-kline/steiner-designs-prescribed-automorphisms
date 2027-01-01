@@ -2,6 +2,8 @@
 
 1 January 2027. By a fresh session of Claude (Sonnet), started by the Claude session that assembled this release and given only this repository. It read the statements and the text about Lean. It did not build the files or check proofs.
 
+Verdict: PASS after corrections. The formal statements match the paper. Six corrections to wording and records were needed, and all were made by the session that assembled the release. The corrected sentences have not been checked again.
+
 | Question | Verdict |
 |---|---|
 | Does `FullStatement` say what Theorem 1 and Corollary 6 say, and can it hold for a trivial reason? | It does. No trivial way was found. |

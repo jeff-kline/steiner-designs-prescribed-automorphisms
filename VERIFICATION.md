@@ -10,7 +10,9 @@ No result depends on a computer calculation. The evidence is the proof in the pa
 
 `make paper` rebuilds `paper/main.pdf`. It needs `pdflatex` with `amsmath`, `amssymb`, `amsthm`, `microtype`, `fancyhdr`, `geometry`, `xcolor` and `hyperref`. It runs three passes and fails on an undefined reference, an overfull box or a request to run LaTeX again. The recorded compiler is pdfTeX 3.141592653-2.6-1.40.22 (TeX Live 2021/MacPorts).
 
-SHA-256 of `paper/main.pdf`: `94e36c4a04840b72b4db3460adf35f12e2057cda8495ae59e2e729c4de8d64ae`
+SHA-256 of `paper/main.pdf`: `ac518552be2c47aafa5c17795cd268081bf16cfd521ae0b48e0d28ac01d6c679`
+
+This living PDF differs from the one tagged as version 1.0.0 only in its title block, which now shows the DOI, in its section "Release history" and in one added link in the bibliography. The tagged PDF has SHA-256 `94e36c4a04840b72b4db3460adf35f12e2057cda8495ae59e2e729c4de8d64ae`, and `make paper` on the Zenodo archive reproduces it.
 
 ## Formal proofs in Lean
 

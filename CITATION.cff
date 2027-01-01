@@ -3,6 +3,8 @@ message: "Please cite this work using the version information below."
 title: "A proof of Babai’s conjecture on automorphism groups of Steiner designs"
 type: software
 version: "1.0.0"
+date-released: 2027-01-01
+doi: "10.5281/zenodo.25871806"
 repository-code: "https://github.com/jeff-kline/steiner-designs-prescribed-automorphisms"
 authors:
   - family-names: Kline
@@ -13,3 +15,7 @@ keywords:
   - block designs
   - automorphism groups
   - Babai conjecture
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25871806"
+    description: "Version 1.0.0"

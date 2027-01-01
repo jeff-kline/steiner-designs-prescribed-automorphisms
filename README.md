@@ -2,7 +2,7 @@
 
 Jeffery Kline
 
-**Status: version 1.0.0 admitted 2027-01-01 (UTC).** Tag [`v1.0.0`](https://github.com/jeff-kline/steiner-designs-prescribed-automorphisms/releases/tag/v1.0.0), version DOI [10.5281/zenodo.25871806](https://doi.org/10.5281/zenodo.25871806), all versions [10.5281/zenodo.25871805](https://doi.org/10.5281/zenodo.25871805). Lean 4 checks the proof from one consequence of a published theorem of Keevash. A separate AI session reviewed what Lean does not check and found no gap. No independent human expert has examined the proof. Admission is a release decision, not peer review. [Read the paper (PDF)](paper/main.pdf) · [Review record](audit/README.md) · [Release record](ADMISSION.md)
+**Status: version 1.0.0 admitted 2027-01-01 (UTC).** Tag [`v1.0.0`](https://github.com/jeff-kline/steiner-designs-prescribed-automorphisms/releases/tag/v1.0.0), version DOI [10.5281/zenodo.25871806](https://doi.org/10.5281/zenodo.25871806), all versions [10.5281/zenodo.25871805](https://doi.org/10.5281/zenodo.25871805). Lean 4 checks the proof from one consequence of a published theorem of Keevash. A separate AI session reviewed what Lean does not check and found no gap. No independent human expert has examined the proof. Admission is a release decision, not peer review. [Read the paper (PDF)](paper/main.pdf) · [Hexagon](https://hexagonmath.org/abs/2701.00811) · [Review record](audit/README.md) · [Release record](ADMISSION.md)
 
 A Steiner design with block size $k$ is a set of points with a family of $k$-point blocks such that every two points lie together in exactly one block. We prove that for every $k\ge3$ and every finite group $G$ there are infinitely many $v$ for which some Steiner design with $v$ points and block size $k$ has full automorphism group isomorphic to $G$. This proves Conjecture 2.8 of Babai (1981), which asks for one such design for each $k$ and $G$, in the stronger form stated by Kantor. It was previously known for $k=3$ and when $k$ or $k-1$ is a prime power.
 
@@ -60,6 +60,8 @@ A fresh session of Claude, given only the paper, the Lean statements then availa
 
 Jeffery Kline, *A proof of Babai’s conjecture on automorphism groups of Steiner designs*, version 1.0.0, 2027, [doi:10.5281/zenodo.25871806](https://doi.org/10.5281/zenodo.25871806). All versions: [doi:10.5281/zenodo.25871805](https://doi.org/10.5281/zenodo.25871805). See the [citation metadata](CITATION.cff) and [correction policy](CORRECTIONS.md).
 
+The paper is also deposited on Hexagon as [hexagon:2701.00811](https://hexagonmath.org/abs/2701.00811) under CC BY 4.0. Hexagon does not assign DOIs, so please cite the version DOI.
+
 ## License
 
-GPL-3.0-only; see [LICENSE](LICENSE).
+GPL-3.0-only; see [LICENSE](LICENSE). The paper itself (the `.tex` files and `main.pdf` in `paper/`) is also available under CC BY 4.0.

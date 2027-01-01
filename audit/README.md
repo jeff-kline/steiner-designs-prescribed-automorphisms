@@ -1,0 +1,21 @@
+# Review record
+
+**No independent review has been made.** Two AI systems, Codex and Claude, wrote the proof and the paper, and both readings below are by them. No human expert has examined the proof.
+
+| Reading | By | Covers | Result |
+|---|---|---|---|
+| [Challenge record](inputs/babai-2.8/CHECKS.md) | Codex, who wrote the proof | the whole argument | no open objection |
+| Reading of the proof | Claude, who contributed ideas to it | Lemma 2 against Keevash's definitions and Theorem 3.1; Sections 3 to 5 by hand; the final text including Corollary 6 | no gap found |
+| Reading of the title, abstract and introduction | Codex | the version of 1 January 2027 before the changes below | five findings, all accepted |
+
+The five findings on the opening text, and what was done:
+
+1. The title said "every block size", which includes size 2, where the claim is false. Title changed, and the README states the exclusion.
+2. "Exclude all $v!$ permutations" ignored those that come from $G$, and "rigid pattern" ignored the pattern's own symmetries. Both reworded.
+3. The outline of the rigidity argument did not say that the near case assumes an automorphism, nor that independence holds only after some choices are revealed. Rewritten in three cases.
+4. The outline of the existence argument suggested that any partial design can be completed, and that $H$ acts on the seed. Rewritten with the bounded-damage condition and with $G$ acting.
+5. "The first block size left open" claimed more than was checked. It now says that 15 is the smallest $k$ for which neither $k$ nor $k-1$ is a prime power.
+
+`inputs/babai-2.8/` holds Codex's final draft, its challenge record and the isolated statement, unchanged. Links in those files point to private working folders. `paper/core.tex` is Sections 2 to 5 of that draft with one label added.
+
+**Not covered by any reading:** the proof of Keevash's Theorem 3.1.

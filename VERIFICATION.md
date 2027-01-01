@@ -10,4 +10,4 @@ No result depends on a computer calculation. The evidence is the proof in the pa
 
 `make paper` rebuilds `paper/main.pdf`. It needs `pdflatex` with `amsmath`, `amssymb`, `amsthm`, `microtype`, `fancyhdr`, `geometry`, `xcolor` and `hyperref`. It runs three passes and fails on an undefined reference, an overfull box or a request to run LaTeX again. The recorded compiler is pdfTeX 3.141592653-2.6-1.40.22 (TeX Live 2021/MacPorts).
 
-SHA-256 of `paper/main.pdf`: `8867b1411a042dd971c5aa4075c64f17fccd0b03aa3081ecffcb6e786b1aa58e`
+SHA-256 of `paper/main.pdf`: `a0c03e2e4e2b5e776a8012e2754386f0a76856e17afad6ee406fa3e03c070331`
